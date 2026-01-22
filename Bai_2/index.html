@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <!-- meta viewport để responsive trên điện hoại -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng Linh kiện PC TechMaster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- header chứa logo và menu -->
+    <header>
+        <h1>Cửa hàng Linh kiện PC TechMaster</h1>
+        
+        <!-- nav chứa các link điều hướng -->
+        <nav>
+            <!-- unordered list chứa các list item -->
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Sản phẩm</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- main chứa nội dung chính -->
+    <main>
+        <!-- thẻ section để tạo ra các khối nội dung riêng biệt -->
+        <section>
+            <h2>Giới thiệu</h2>
+            <p>Chuyên cung cấp các linh kiện máy tính cao cấp: CPU, GPU, RAM, SSD chính hãng.</p>
+        </section>
+
+        <!-- section danh sách cpu -->
+        <section>
+            <h2>Vi xử lý (CPU)</h2>
+            <div class="product-list">
+            <article class="product-item">
+                <h3>Intel Core i9-14900K</h3>
+                <!-- img để hiển thị hình ảnh, src là đường dẫn đến hình ảnh, alt là mô tả hình ảnh, width là chiều rộng của hình ảnh -->
+                <img src="images/cpu_i9_14900k.jpg" alt="Intel Core i9-14900K" width="150">
+                <!-- p để hiển thị văn bản -->
+                <p>Mô tả: 24 nhân, 32 luồng, xung nhịp lên đến 6.0GHz.</p>
+                <!-- strong để in đậm văn bản -->
+                <p>Giá: <strong>15.000.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>Intel Core i7-14700K</h3>
+                <!-- src ảnh là link trên mạng -->
+                <img src="https://product.hstatic.net/200000320233/product/i7_01bbf06595c041489008499b74309cd5_1024x1024.jpg" alt="Intel Core i7-14700K" width="150">
+                <p>Mô tả: 20 nhân, 28 luồng, hiệu năng gaming xuất sắc.</p>
+                <p>Giá: <strong>11.000.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>Intel Core i5-13600K</h3>
+                <img src="images/cpu_i5_13600k.jpg" alt="Intel Core i5-13600K" width="150">
+                <p>Mô tả: Best p/p cho gaming tầm trung.</p>
+                <p>Giá: <strong>7.500.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>AMD Ryzen 9 7950X</h3>
+                <img src="images/cpu_ryzen_9_7950x.jpg" alt="AMD Ryzen 9 7950X" width="150">
+                <p>Mô tả: 16 nhân, 32 luồng, đa nhiệm cực tốt.</p>
+                <p>Giá: <strong>14.500.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>AMD Ryzen 7 7800X3D</h3>
+                <img src="images/cpu_ryzen_7_7800x3d.jpg" alt="AMD Ryzen 7 7800X3D" width="150">
+                <p>Mô tả: CPU gaming tốt nhất thế giới hiện nay.</p>
+                <p>Giá: <strong>10.000.000 VNĐ</strong></p>
+            </article>
+            </div>
+        </section>
+
+        <!-- section danh sách vga -->
+        <section>
+            <h2>Card màn hình (GPU)</h2>
+            <div class="product-list">
+            <article class="product-item">
+                <h3>NVIDIA RTX 4090</h3>
+                <img src="images/gpu_rtx_4090.jpg" alt="NVIDIA RTX 4090" width="150">
+                <p>Mô tả: 24GB VRAM, quái vật đồ họa.</p>
+                <p>Giá: <strong>45.000.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>NVIDIA RTX 4080 Super</h3>
+                <img src="images/gpu_rtx_4080_super.jpg" alt="NVIDIA RTX 4080 Super" width="150">
+                <p>Mô tả: 16GB VRAM, chơi mượt mọi game 4K.</p>
+                <p>Giá: <strong>30.000.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>NVIDIA RTX 4070 Ti</h3>
+                <img src="images/gpu_rtx_4070_ti.jpg" alt="NVIDIA RTX 4070 Ti" width="150">
+                <p>Mô tả: 12GB VRAM, tối ưu cho màn hình 2K.</p>
+                <p>Giá: <strong>22.000.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>AMD Radeon RX 7900 XTX</h3>
+                <img src="images/gpu_rx_7900_xtx.jpg" alt="AMD Radeon RX 7900 XTX" width="150">
+                <p>Mô tả: 24GB VRAM, đối thủ xứng tầm của RTX 4080.</p>
+                <p>Giá: <strong>26.000.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>AMD Radeon RX 7800 XT</h3>
+                <img src="images/gpu_rx_7800_xt.jpg" alt="AMD Radeon RX 7800 XT" width="150">
+                <p>Mô tả: 16GB VRAM, hiệu năng/giá thành cực tốt.</p>
+                <p>Giá: <strong>14.000.000 VNĐ</strong></p>
+            </article>
+            </div>
+        </section>
+
+        <!-- section danh sách ram -->
+        <section>
+            <h2>Bộ nhớ trong (RAM)</h2>
+            <div class="product-list">
+            <article class="product-item">
+                <h3>Corsair Vengeance 32GB DDR5</h3>
+                <img src="images/ram_corsair_vengeance.jpg" alt="Corsair Vengeance 32GB" width="150">
+                <p>Mô tả: Bus 6000MHz, tản nhiệt nhôm cao cấp.</p>
+                <p>Giá: <strong>3.500.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>G.Skill Trident Z5 RGB 32GB</h3>
+                <img src="images/ram_gskill_trident.jpg" alt="G.Skill Trident Z5" width="150">
+                <p>Mô tả: Bus 6400MHz, LED RGB đẹp mắt.</p>
+                <p>Giá: <strong>4.200.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>Kingston Fury Beast 16GB</h3>
+                <img src="images/ram_kingston_fury.jpg" alt="Kingston Fury Beast" width="150">
+                <p>Mô tả: Bus 5600MHz, giá cả phải chăng.</p>
+                <p>Giá: <strong>1.500.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>Corsair Dominator Platinum 64GB</h3>
+                <img src="images/ram_corsair_dominator.jpg" alt="Corsair Dominator" width="150">
+                <p>Mô tả: Bus 6200MHz, phân khúc cao cấp nhất.</p>
+                <p>Giá: <strong>8.500.000 VNĐ</strong></p>
+            </article>
+
+            <article class="product-item">
+                <h3>TeamGroup T-Force Delta 32GB</h3>
+                <img src="images/ram_teamgroup_tforce.jpg" alt="TeamGroup T-Force" width="150">
+                <p>Mô tả: Bus 6000MHz, thiết kế góc cạnh.</p>
+                <p>Giá: <strong>3.200.000 VNĐ</strong></p>
+            </article>
+            </div>
+        </section>
+
+        <!-- section form liên hệ -->
+        <section>
+            <h2>Liên hệ đặt hàng</h2>
+            <form action="#" method="get">
+                <div>
+                    <!-- label nhãn mô tả cho input -->
+                    <label for="name">Họ và tên:</label>
+                    <br>
+                    <!-- input nhập liệu văn bản -->
+                    <input type="text" id="name" name="name" required placeholder="Nhập tên của bạn">
+                </div>
+                
+                <div>
+                    <label for="email">Email:</label>
+                    <br>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+                
+                <div>
+                    <label for="message">Lời nhắn:</label>
+                    <br>
+                    <!-- textarea nhập văn bản nhiều dòng -->
+                    <textarea id="message" name="message" rows="4" cols="30" placeholder="Bạn cần tư vấn sản phẩm gì?"></textarea>
+                </div>
+
+                <div>
+                    <!-- button nút bấm gửi form -->
+                    <button type="submit">Gửi thông tin</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- footer chân trang -->
+    <footer>
+        <p>&copy; 2026 Cửa hàng Linh kiện PC TechMaster. Địa chỉ: Số 1 Đại Cồ Việt, Hà Nội.</p>
+    </footer>
+
+</body>
+</html>
